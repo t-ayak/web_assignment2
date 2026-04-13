@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🧸 Pastel RPS Party 🧸</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-box"> <h1 class="title">ROCK PAPER SCISSORS</h1>
+        <p>Choose your hand...</p>
+
+        <div class="choices">
+            <button onclick="play(0)" class="hand-btn">✊<br>ROCK</button>
+            <button onclick="play(1)" class="hand-btn">✌️<br>SCISSORS</button>
+            <button onclick="play(2)" class="hand-btn">✋<br>PAPER</button>
+        </div>
+
+        <div class="result-area">
+            <div class="battle-field">
+                <span id="my-hand">?</span> <span class="vs">vs</span>
+                <span id="pc-hand">?</span> </div>
+            <h2 id="result">...</h2> </div>
+        
+        <footer>
+            <p>Created by Kobayashi Ayaka - 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
